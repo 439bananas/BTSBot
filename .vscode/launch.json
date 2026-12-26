@@ -1,23 +1,17 @@
 {
-    "configurations": [
-        {
-            "type": "msedge",
-            "name": "Open browser window",
-            "request": "launch",
-            "url": "http://localhost:8082"
-        },
-        {
-            "type": "node",
-            "request": "launch",
-            "name": "Debug BTS Bot standalone",
-            "skipFiles": ["<node_internals>/**"],
-            "program": "${workspaceFolder}\\src\\core\\index.js"
-          }
-    ],
-    "compounds": [
-        {
-            "name": "Start BTS Bot with browser",
-            "configurations": ["Open browser window", "Debug BTS Bot standalone"]
-        }
-    ]
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug node process",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "program": "${workspaceFolder}/src/core/index.js",
+      "skipFiles": [
+        "<node_internals/**"
+      ],
+      "stopOnEntry": true,
+      "console": "externalTerminal"
+    }
+  ]
 }

@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.2.32526.322
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9092AA53-FB77-4645-B42D-1CCCA6BD08BD}") = "BTSBot", "BTSBot.njsproj", "{CC7C5A02-0F2E-48CF-BB70-53BBF647FA1C}"
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "BTSBot", "BTSBot.esproj", "{11469EA8-D4A5-4226-9488-653063089800}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,8 +11,12 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{CC7C5A02-0F2E-48CF-BB70-53BBF647FA1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{CC7C5A02-0F2E-48CF-BB70-53BBF647FA1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11469EA8-D4A5-4226-9488-653063089800}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11469EA8-D4A5-4226-9488-653063089800}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11469EA8-D4A5-4226-9488-653063089800}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{11469EA8-D4A5-4226-9488-653063089800}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11469EA8-D4A5-4226-9488-653063089800}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11469EA8-D4A5-4226-9488-653063089800}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
